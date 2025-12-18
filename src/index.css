@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #141414;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
